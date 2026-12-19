@@ -1,0 +1,130 @@
+body{
+    background-color: #f4f6f4;
+    color: #333333;
+    font-family: Arial,sans-serif;
+}
+h1{
+    color: darkblue;
+    font-size: 32px;
+    text-align: center;
+}
+
+.description{
+    color: green;
+    font-size: 18px;
+    font-weight: bold;
+    text-align: center;
+
+    background-color: lightyellow;
+    padding: 20px;
+    border: 2px solid black;
+    margin: 30px;
+
+    width: 400px;
+    height: 60px;
+}
+#main-title{
+    color: purple;
+    text-decoration: underline;
+
+}
+.primary-button{
+    background-color: #2563eb;
+    color: white;
+    padding: 12px 24px;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+.primary-button:hover{
+    background-color: #1d4ed8;
+}
+.nav-link{
+    color: #2563eb;
+    text-decoration: none;
+    font-size: 16px;
+
+}
+
+.nav-link:hover{
+
+    color: #1d4ed8;
+    text-decoration: underline;
+}
+
+.flex-container{
+    display: flex;
+    flex-direction: row;
+    gap: 15px;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    height: 350px;
+    min-height: 200px;
+    background-color: lightgray;
+
+}
+
+.flex-item{
+    background-color: lightblue;
+    padding: 20px;
+    border: 1px solid blue;
+    width: 150px;
+
+
+}
+.grid-container{
+    position: relative;
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    grid-auto-rows: 100px;
+    gap: 10px;
+
+}
+.grid-item{
+    background-color: lightblue;
+    padding: 25px;
+    border: 1px solid blue;
+    text-align: center;
+}
+.featured{
+
+    grid-column: span 2;
+    grid-row: span 2;
+}
+
+.product-card{
+    position: relative;
+    width: 250px;
+    padding: 30px;
+    margin-top: 30px;
+    background-color: lightblue;
+
+}
+
+.new-badge{
+    position: absolute;
+    top: 0;
+    right: 0;
+    background-color: red;
+    color: white;
+    padding: 5px 10px;
+}
+
+.fixed-button {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background-color: green;
+    color: white;
+    padding: 15px;
+}
+
+.sticky-title {
+    position: sticky;
+    top: 0;
+    background-color: yellow;
+    padding: 15px;
+}
