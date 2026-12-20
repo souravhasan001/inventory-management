@@ -1,18 +1,19 @@
 /* Basic reset */
-*{
+* {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
+
 /* Dashboard layout */
-.dashboard{
+.dashboard {
     display: flex;
     min-height: 100vh;
 
 }
 
 /* Sidebar */
-.sidebar{
+.sidebar {
     width: 250px;
     background-color: #1e283b;
     color: white;
@@ -54,22 +55,260 @@
     margin-bottom: 12px;
     color: #1e293b;
 }
+
 /*Dashboard summery caeds*/
-.dashboard-cards{
+.dashboard-cards {
     display: grid;
-    grid-template-columns: repeat(4,1fr);
+    grid-template-columns: repeat(4, 1fr);
     gap: 20px;
     margin-top: 30px;
 }
 
-.card{
+.card {
     background-color: white;
     padding: 25px;
     border-radius: 10px;
     box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
 }
-.card h3{
+
+.card h3 {
     color: #64748b;
     margin-bottom: 15px;
+
+}
+
+/* Product form container */
+.product-form {
+    background-color: #ffffff;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+    max-width: 520px;
+    width: 100%;
+    margin: 30px auto;
+}
+
+/* Form heading */
+.product-form h2 {
+    margin-bottom: 20px;
+    color: #1e293b;
+}
+
+/* Form labels */
+.product-form label {
+    display: block;
+    margin-top: 15px;
+    margin-bottom: 6px;
+    font-weight: 600;
+    color: #1f2937;
+}
+
+/* Form inputs and dropdown */
+.product-form input,
+.product-form select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #d1d5db;
+    border-radius: 8px;
+    font-size: 16px;
+}
+
+/* Input focus effect */
+.product-form input:focus,
+.product-form select:focus {
+    outline: 2px solid #3b82f6;
+    border-color: #3b82f6;
+    box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.12);
+}
+
+/* Smooth input transitions */
+.product-form input,
+.product-form select {
+    transition: all 0.2s ease;
+}
+
+/* Smooth button hover */
+.product-form button {
+    transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+/* Button hover effect */
+.product-form button:hover {
+    background-color: #1d4ed8;
+    transform: translateY(-2px);
+}
+
+/* Add Product button */
+.product-form button {
+    width: 100%;
+    margin-top: 20px;
+    padding: 12px;
+    background-color: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+/* Button hover effect */
+.product-form button:hover {
+    background-color: #1d4ed8;
+}
+
+/* Responsive product form */
+@media (max-width: 600px) {
+
+    .main-content {
+        padding: 20px;
+    }
+
+    .product-form {
+        max-width: 520px;
+        margin: 30px auto;
+    }
+
+    .product-form h2 {
+        font-size: 20px;
+    }
+
+    .product-form input,
+    .product-form select,
+    .product-form button {
+        font-size: 14px;
+    }
+
+}
+
+/* Center Products page heading */
+.main-content h1,
+.main-content>p {
+    text-align: center;
+}
+
+/* Add spacing below the description */
+.main-content>p {
+    margin-top: 10px;
+    margin-bottom: 25px;
+}
+
+/* Hide product modal by default */
+.modal-overlay {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(15, 23, 42, 0.65);
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+    padding: 20px;
+}
+
+/* Close modal button */
+.close-modal {
+    position: absolute;
+    top: 15px;
+    right: 18px;
+    width: 35px;
+    height: 35px;
+    border: none;
+    border-radius: 50%;
+    background-color: #f1f5f9;
+    color: #64748b;
+    font-size: 24px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.close-modal:hover {
+    background-color: #fee2e2;
+    color: #dc2626;
+}
+
+/* Close button */
+.product-form .close-modal {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    width: 35px;
+    height: 35px;
+    padding: 0;
+    margin: 0;
+    border: none;
+    border-radius: 50%;
+    background-color: #f1f5f9;
+    color: #64748b;
+    font-size: 22px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.product-form .close-modal:hover {
+    background-color: #fee2e2;
+    color: #dc2626;
+}
+
+.product-form {
+    position: relative;
+    background-color: #ffffff;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+    max-width: 520px;
+    margin: 30px auto;
+}
+
+/* Popup entrance animation */
+@keyframes popupBounce {
+    0% {
+        opacity: 0;
+        transform: scale(0.5);
+    }
+
+    60% {
+        opacity: 1;
+        transform: scale(1.1);
+    }
+
+    80% {
+        transform: scale(0.95);
+    }
+
+    100% {
+        transform: scale(1);
+    }
+}
+
+.popup-animate {
+    animation: popupBounce 0.6s ease-out;
+}
+
+@keyframes popupClose {
+    from {
+        opacity: 1;
+        transform: scale(1);
+    }
+
+    to {
+        opacity: 0;
+        transform: scale(0.7);
+    }
+}
+
+.popup-closing {
+    animation: popupClose 0.2s ease-in forwards;
+}
+
+.product-form input,
+.product-form select {
+    width: 100%;
     
 }
