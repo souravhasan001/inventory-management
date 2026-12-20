@@ -13,3 +13,12 @@ let totalProducts = 120;
 
  const totalProductsElement = document.getElementById("total-products");
  totalProductsElement.textContent=totalProducts;
+
+ const addProductButton = document.getElementById("add-product-btn");
+ addProductButton.addEventListener("click", function() {
+
+    totalProducts++;
+
+    totalProductsElement.textContent = totalProducts;
+
+});
