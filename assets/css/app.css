@@ -310,5 +310,118 @@
 .product-form input,
 .product-form select {
     width: 100%;
-    
+
+}
+
+/* Products table header */
+
+.table-header {
+    display: flex;
+    justify-content: flex-end;
+    margin-bottom: 20px;
+}
+
+.table-header button {
+    background-color: #2563eb;
+    color: white;
+    padding: 12px 24px;
+    font-size: 16px;
+    font-weight: 600;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.table-header button:hover {
+    background-color: #1d4ed8;
+}
+
+.products-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+    background-color: #ffffff;
+    padding: 16px;
+    color: #475569;
+    font-size: 14px;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.products-table thead {
+    background-color: #f1f5f9;
+}
+
+.products-table th {
+    padding: 16px;
+    text-align: left;
+    color: #334155;
+    font-size: 14px;
+    font-weight: 600;
+    border-bottom: 2px solid #e2e8f0;
+    border-collapse: separate;
+    border-spacing: 0 8px;
+}
+
+.products-table td {
+    padding: 16px 20px;
+    color: #475569;
+    font-size: 14px;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.products-table tbody tr:hover {
+    background-color: #f8fafc;
+}
+
+.products-table td button {
+    width: 36px;
+    height: 36px;
+    padding: 0;
+    margin-right: 8px;
+    border: none;
+    border-radius: 7px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.edit-btn {
+    background-color: #dbeafe;
+    color: #1d4ed8;
+}
+
+.delete-btn {
+    background-color: #fee2e2;
+    color: #dc2626;
+}
+
+.edit-btn:hover {
+    background-color: #bfdbfe;
+}
+
+.delete-btn:hover {
+    background-color: #fecaca;
+}
+
+.stock-badge {
+    display: inline-block;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.in-stock {
+    background-color: #dcfce7;
+    color: #15803d;
+}
+
+.low-stock {
+    background-color: #fef3c7;
+    color: #b45309;
+}
+
+.out-of-stock {
+    background-color: #fee2e2;
+    color: #b91c1c;
 }
